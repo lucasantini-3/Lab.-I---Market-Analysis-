@@ -1,6 +1,6 @@
 ---
-title: "Portugal Beer Market & Industry Analysis (2016–2025)"
-author: "Your Name"
+title: "Lab. I - Market Analysis"
+author: "Group 13"
 date: "`r Sys.Date()`"
 output:
   github_document:
@@ -31,13 +31,6 @@ library(ggplot2)
 library(ggrepel)
 library(eurostat)
 
-# ------------------------------------------------------------------------------
-# DATA FILE PATHS (Update these relative paths to match your repository layout)
-# ------------------------------------------------------------------------------
-# Tip: Put your Excel files in a "data/" folder inside the repository.
-size_file <- "data/MarketSize16-25.xlsx"
-comp_file <- "data/CompanyShares16-25.xlsx"
-
 # Helper function to read Euromonitor Passport exports
 read_passport <- function(file) {
   raw <- read_excel(file, col_names = FALSE, col_types = "text")
@@ -55,10 +48,6 @@ prep_eurostat <- function(df) {
   df %>% mutate(year = as.integer(format(as.Date(time), "%Y")))
 }
 ```
-
-## Overview
-
-This document presents a reproducible empirical analysis of the **Portuguese beer market and brewing industry**, combining retail/market data from **Euromonitor International (Passport)** with structural industry data from **Eurostat (SBS/EBS and HICP)**.
 
 ---
 
