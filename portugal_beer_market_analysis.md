@@ -1,7 +1,6 @@
 ---
 title: "Lab. I - Market Analysis"
 author: "Group 13"
-date: "`r Sys.Date()`"
 output:
   github_document:
     toc: true
